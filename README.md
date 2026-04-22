@@ -2,8 +2,6 @@
 
 # 🔐 Git + SSH with TWO GitHub Accounts (personal & work)
 
-*A complete step‑by‑step guide with examples*
-
 ***
 
 ## 🎯 What this tutorial solves
@@ -48,14 +46,6 @@ Make sure you have:
 ```bash
 git --version
 ssh -V
-```
-
-If missing:
-
-```bash
-sudo pacman -S git openssh
-# or
-sudo apt install git openssh-client
 ```
 
 ***
